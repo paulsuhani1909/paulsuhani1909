@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 270" width="490" height="270"><defs><path id="heart" d="M0,8 C-14,-2 -10,-14 0,-6 C10,-14 14,-2 0,8Z"/><path id="star" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2Z"/></defs>
+<rect x="3" y="3" width="484" height="264" rx="22" fill="#fff5f9" stroke="#ffc2d9" stroke-width="3"/>
+<text x="245" y="52" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="24" fill="#e86a9f">sohani's github stats</text>
+<g transform="translate(70,44)"><use href="#star" fill="#e8c9ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></use></g>
+<g transform="translate(420,44)"><use href="#star" fill="#bfe3ff"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></use></g>
+<g transform="translate(42,85)"><use href="#heart" fill="#ffb3d1"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.0s" repeatCount="indefinite"/></use></g>
+<text x="62" y="90" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">public repos</text>
+<text x="448" y="90" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">5</text>
+<g transform="translate(42,113)"><use href="#heart" fill="#e0c3fc"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.3s" repeatCount="indefinite"/></use></g>
+<text x="62" y="118" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">contributions, last year</text>
+<text x="448" y="118" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">37</text>
+<g transform="translate(42,141)"><use href="#heart" fill="#bfe3ff"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/></use></g>
+<text x="62" y="146" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">current streak</text>
+<text x="448" y="146" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">3 days</text>
+<g transform="translate(42,169)"><use href="#heart" fill="#ffb3d1"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></use></g>
+<text x="62" y="174" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">best day</text>
+<text x="448" y="174" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">19 commits</text>
+<g transform="translate(42,197)"><use href="#heart" fill="#e0c3fc"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/></use></g>
+<text x="62" y="202" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">followers / following</text>
+<text x="448" y="202" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">0 / 1</text>
+<g transform="translate(42,225)"><use href="#heart" fill="#bfe3ff"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/></use></g>
+<text x="62" y="230" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">here since</text>
+<text x="448" y="230" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="19" fill="#e86a9f">Jul 2024</text>
+</svg>

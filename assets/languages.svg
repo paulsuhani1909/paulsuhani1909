@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 270" width="490" height="270"><defs><path id="star" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2Z"/></defs>
+<rect x="3" y="3" width="484" height="264" rx="22" fill="#fff5f9" stroke="#ffc2d9" stroke-width="3"/>
+<text x="245" y="52" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="24" fill="#e86a9f">most used languages</text>
+<g transform="translate(60,44)"><use href="#star" fill="#e8c9ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></use></g>
+<g transform="translate(430,44)"><use href="#star" fill="#bfe3ff"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></use></g>
+<text x="42" y="90" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">Python</text>
+<text x="448" y="90" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="17" fill="#e86a9f">75%</text>
+<rect x="42" y="100" width="406" height="14" rx="7" fill="#ffe0ee"/>
+<rect x="42" y="100" width="0" height="14" rx="7" fill="#f4a6c0"><animate attributeName="width" values="0;292;292;0" keyTimes="0;0.3;0.9;1" dur="7s" repeatCount="indefinite"/></rect>
+<text x="42" y="142" font-family="'Courier New',monospace" font-size="14" fill="#a0668a">Jupyter Notebook</text>
+<text x="448" y="142" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="17" fill="#e86a9f">25%</text>
+<rect x="42" y="152" width="406" height="14" rx="7" fill="#ffe0ee"/>
+<rect x="42" y="152" width="0" height="14" rx="7" fill="#b794f4"><animate attributeName="width" values="0;97;97;0" keyTimes="0;0.3;0.9;1" dur="7s" repeatCount="indefinite"/></rect>
+<text x="245" y="240" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="14" fill="#c87fb0">by repo count</text></svg>
