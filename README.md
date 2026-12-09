@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/hero.svg" width="100%" alt="Sohani Paul pastel banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=E86A9F&center=true&vCenter=true&width=700&lines=%F0%9F%8E%80+Hey+there%2C+I'm+Sohani;%F0%9F%8C%99+Pretty+lil+code+baby;%F0%9F%92%BF+Code%2C+crochet+%26+good+vibes;%F0%9F%A7%B6+Crochet+queen+with+a+keyboard;%F0%9F%8F%96%EF%B8%8F+Beach+babe+with+a+laptop;%F0%9F%9A%97+Cars%2C+parties+%26+pretty+things" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=E86A9F&center=true&vCenter=true&width=700&lines=%F0%9F%8E%80+Hey+there%2C+I'm+Sohani;%F0%9F%98%8C+Cute%2C+clever+%26+a+little+smug;%F0%9F%92%BF+Code%2C+crochet+%26+good+vibes;%F0%9F%A7%B6+Crochet+queen+with+a+keyboard;%F0%9F%8F%96%EF%B8%8F+Beach+babe+with+a+laptop;%F0%9F%9A%97+Cars%2C+parties+%26+pretty+things" alt="Typing SVG" />
 
 <br/>
 
