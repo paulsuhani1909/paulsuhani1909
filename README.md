@@ -103,8 +103,7 @@ My current main project, a lightweight bot still in the oven. 🧁
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/stats.svg" width="49%" alt="github stats"/>
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/languages.svg" width="49%" alt="most used languages"/>
+<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/languages.svg" width="60%" alt="most used languages"/>
 
 <br/>
 
