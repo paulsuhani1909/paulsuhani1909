@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28">
+<defs>
+<linearGradient id="dl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="250" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#7b2ff7"/><stop offset="0.5" stop-color="#ff2e93"/><stop offset="1" stop-color="#7b2ff7"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;250 0" dur="3s" repeatCount="indefinite"/></linearGradient>
+<path id="h" d="M0,8 C-14,-2 -10,-14 0,-6 C10,-14 14,-2 0,8Z"/>
+<path id="s" d="M0,-9 L2,-2 L9,0 L2,2 L0,9 L-2,2 L-9,0 L-2,-2Z"/>
+</defs>
+<rect x="0" y="12" width="440" height="4" rx="2" fill="url(#dl)"/>
+<rect x="560" y="12" width="440" height="4" rx="2" fill="url(#dl)"/>
+<g transform="translate(470,14)"><use href="#s" fill="#ffb3de"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/></use></g>
+<g transform="translate(500,14)"><use href="#h" fill="#ff2e93"><animateTransform attributeName="transform" type="scale" values="1;1.5;1" dur="1s" repeatCount="indefinite"/></use></g>
+<g transform="translate(530,14)"><use href="#s" fill="#ffb3de"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></use></g>
+</svg>
