@@ -109,10 +109,6 @@ My current main project, a lightweight bot still in the oven. 🧁
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=paulsuhani1909&background=fff0f6&border=ffc2d9&ring=e86a9f&fire=f4a6c0&currStreakNum=8a4b6e&currStreakLabel=e86a9f&sideNums=8a4b6e&sideLabels=b794f4&dates=b58aa5" alt="streak"/>
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/activity.svg" width="100%" alt="my last 30 days"/>
-
 </div>
 
 <img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
