@@ -85,15 +85,32 @@ My current main project, a lightweight bot still in the oven. 🧁
 
 <div align="center">
 
+<sub><b>✿ Programming ✿</b></sub>
+
 ![Python](https://img.shields.io/badge/Python-f4a6c0?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-b794f4?style=for-the-badge&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-7fb5e8?style=for-the-badge&logo=pandas&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-b794f4?style=for-the-badge&logo=flask&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-7fb5e8?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-f08fb4?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-c9a7f0?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-f4a6c0?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7fb5e8?style=for-the-badge&logo=git&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-f4a6c0?style=for-the-badge&logo=pytorch&logoColor=white)
+![C](https://img.shields.io/badge/C-b794f4?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-7fb5e8?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-f08fb4?style=for-the-badge&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-c9a7f0?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+<sub><b>✿ Machine Learning & Vision ✿</b></sub>
+
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-f4a6c0?style=for-the-badge&logo=opencv&logoColor=white)
+![Grad-CAM](https://img.shields.io/badge/Grad--CAM-b794f4?style=for-the-badge)
+![SAM / U-Net](https://img.shields.io/badge/SAM_%2F_U--Net-7fb5e8?style=for-the-badge)
+
+<sub><b>✿ Cloud & Tools ✿</b></sub>
+
+![Azure](https://img.shields.io/badge/Azure-7fb5e8?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-f08fb4?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-c9a7f0?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f4a6c0?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-b794f4?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-f08fb4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
