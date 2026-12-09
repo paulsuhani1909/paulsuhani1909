@@ -103,26 +103,17 @@ My current main project, a lightweight bot still in the oven. 🧁
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=paulsuhani1909&show_icons=true&bg_color=fff0f6&title_color=e86a9f&text_color=8a4b6e&icon_color=f4a6c0&ring_color=b794f4&border_color=ffc2d9" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulsuhani1909&layout=compact&bg_color=fff0f6&title_color=e86a9f&text_color=8a4b6e&border_color=ffc2d9" alt="top languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=paulsuhani1909&background=fff0f6&border=ffc2d9&ring=e86a9f&fire=f4a6c0&currStreakNum=8a4b6e&currStreakLabel=e86a9f&sideNums=8a4b6e&sideLabels=b794f4&dates=b58aa5" alt="streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=paulsuhani1909&bg_color=fff0f6&color=e86a9f&line=f4a6c0&point=b794f4&area=true&area_color=ffc2d9&hide_border=true&title_color=e86a9f" alt="activity graph"/>
+<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/obsession-meter.svg" width="100%" alt="my obsession meter"/>
 
 </div>
 
 <img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
 
-## 🐍 The Pink Snake Eats My Commits
+## 🚗 Road Trip to the Beach
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/output/github-contribution-grid-snake.svg" alt="Pink snake eating contributions" width="100%"/>
+<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/road-trip.svg" width="100%" alt="pink car driving to the beach"/>
 
 </div>
 
@@ -144,4 +135,3 @@ Got a project idea, a crochet pattern, a road trip plan or a beach party? Let's 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd1e3,50:e8d5ff,100:cde7ff&height=140&section=footer&animation=twinkling" width="100%" alt="footer"/>
