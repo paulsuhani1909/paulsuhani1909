@@ -33,54 +33,6 @@
 
 <img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
 
-## 💿 Featured Projects: *Now Playing*
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🪐 [ml-projects](https://github.com/paulsuhani1909/ml-projects)
-Two ML mini-projects:
-- 🔭 **ExoScan**: Kepler exoplanet classification
-- ✈️ **SkyPulse**: flight arrival delay regression
-
-![Jupyter](https://img.shields.io/badge/Jupyter-f4a6c0?style=flat-square&logo=jupyter&logoColor=white)
-![Python](https://img.shields.io/badge/Python-b794f4?style=flat-square&logo=python&logoColor=white)
-![sklearn](https://img.shields.io/badge/scikit--learn-7fb5e8?style=flat-square&logo=scikit-learn&logoColor=white)
-
-  </td>
-  <td width="50%" valign="top">
-
-### 📄 [statement-analyzer](https://github.com/paulsuhani1909/statement-analyzer)
-Drop in a financial statement, get clear, pretty insights out. 💸
-
-![Python](https://img.shields.io/badge/Python-b794f4?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-f4a6c0?style=flat-square&logo=streamlit&logoColor=white)
-
-  </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🪲 [beetlebot-lite](https://github.com/paulsuhani1909/beetlebot-lite)
-My current main project, a lightweight bot still in the oven. 🧁
-
-![Python](https://img.shields.io/badge/Python-b794f4?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/status-in_progress-7fb5e8?style=flat-square)
-
-  </td>
-  <td width="50%" valign="top">
-
-### 🎶 Remixes (Forks)
-- [streamlit](https://github.com/paulsuhani1909/streamlit): the faster way to build data apps
-- [WIZZY](https://github.com/paulsuhani1909/WIZZY): forked to explore & learn
-
-  </td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
-
 ## 🌸 Tech Stack
 
 <div align="center">
@@ -111,30 +63,6 @@ My current main project, a lightweight bot still in the oven. 🧁
 ![Linux](https://img.shields.io/badge/Linux-c9a7f0?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-f4a6c0?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-b794f4?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
-
-## 🌙 Moonlit Stats
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/languages.svg" width="60%" alt="most used languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=paulsuhani1909&background=fff0f6&border=ffc2d9&ring=e86a9f&fire=f4a6c0&currStreakNum=8a4b6e&currStreakLabel=e86a9f&sideNums=8a4b6e&sideLabels=b794f4&dates=b58aa5" alt="streak"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
-
-## 🐍 The Pink Snake Eats My Commits
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/snake.svg" width="100%" alt="pink snake eating my contributions"/>
 
 </div>
 
