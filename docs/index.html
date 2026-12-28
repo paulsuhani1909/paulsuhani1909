@@ -1,30 +1,31 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sohani’s Cherry Scoop Shop</title>
-<style>body{margin:0;background:#2a0712;color:#fff0f3;font:17px system-ui,sans-serif;text-align:center;padding:12px}main{max-width:460px;margin:auto}h1{font:italic 30px Georgia,serif;margin:6px}
-.stats{display:flex;justify-content:space-around;background:#4a0d1e;border-radius:14px;padding:8px}#say{background:#f7d6c8;color:#3d0a18;border-radius:14px;padding:12px;margin:10px 0;font-weight:600;min-height:44px}
-.two{display:flex;gap:10px}.two>div{flex:1;background:#4a0d1e;border-radius:16px;padding:8px}.cone{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:235px}
-.s{width:66px;height:48px;border-radius:50% 50% 35% 35%;margin-bottom:-10px;position:relative}.w{border:30px solid transparent;border-top:64px solid #d99a5b;border-bottom:0}.t{font-size:28px;line-height:1;margin-bottom:-6px;position:relative;z-index:1}
-#btn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}button{font:inherit;border:3px solid transparent;border-radius:14px;padding:10px 4px;background:#f7d6c8;color:#3d0a18;cursor:pointer}
-button i{display:block;width:30px;height:30px;margin:0 auto 4px;border-radius:50%;font:26px/30px sans-serif}button.next{border-color:#ffd23f;box-shadow:0 0 14px #ffd23f;animation:p 1s infinite}@keyframes p{50%{transform:scale(1.05)}}
-.no{animation:n .3s}@keyframes n{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}#again{width:100%;margin-top:10px}</style>
+<style>body{margin:0;background:radial-gradient(circle at top,#3a0b18,#14050a 70%);min-height:100vh;color:#f3e6e1;font:14px system-ui,sans-serif;text-align:center;padding:20px 14px;box-sizing:border-box}main{max-width:440px;margin:auto}
+h1{font:400 30px Georgia,serif;margin:0 0 16px}.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #ffffff1f;padding:10px 0;color:#b99aa0}.stats b{display:block;font:22px Georgia,serif;color:#f3e6e1}
+#say{margin:14px 0;min-height:36px;font:17px Georgia,serif;color:#e7c6a5}.two{display:grid;grid-template-columns:1fr 1fr;border:1px solid #ffffff1f;border-radius:6px;background:#ffffff06}.two>div{padding:12px;color:#b99aa0}.two>div+div{border-left:1px solid #ffffff1f}
+.cone{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:220px}.s{width:68px;height:54px;border-radius:50% 50% 42% 42%/62% 62% 38% 38%;margin-bottom:-13px;position:relative;box-shadow:inset -9px -10px 16px #0004,inset 7px 7px 12px #fff3}
+.w{width:56px;height:76px;clip-path:polygon(0 0,100% 0,50% 100%);background:repeating-linear-gradient(45deg,#0000 0 9px,#8a5526 9px 11px),repeating-linear-gradient(-45deg,#0000 0 9px,#8a5526 9px 11px),#c99058}
+.t{position:relative;z-index:1;margin-bottom:-4px}.Sprinkles{width:46px;height:12px;background:radial-gradient(circle,#f3d27a 2px,#0000 3px) 0 0/11px 7px,radial-gradient(circle,#f4a9bb 2px,#0000 3px) 5px 3px/13px 8px}.Cookie{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 30% 35%,#4a2a1a 3px,#0000 4px),radial-gradient(circle at 68% 62%,#4a2a1a 3px,#0000 4px),#c99058}.Flake{width:11px;height:40px;border-radius:2px;background:repeating-linear-gradient(25deg,#4b2718 0 4px,#6d3d27 4px 7px);transform:rotate(22deg)}
+#btn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}button{font:inherit;color:inherit;background:#ffffff0a;border:1px solid #ffffff1f;border-radius:6px;padding:11px 4px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}button:hover{background:#ffffff16}
+button i{width:14px;height:14px;border-radius:50%}#btn button.next{border-color:#e7c6a5;background:#e7c6a5;color:#2a0712;font-weight:600}.no{animation:n .25s}@keyframes n{50%{transform:translateX(5px)}}#again{margin:16px auto 0;border:0;background:none;color:#b99aa0;text-decoration:underline}</style>
 <main><h1>Cherry Scoop Shop</h1>
-<div class="stats"><span>⏱ <b id="time"></b>s</span><span>🪙 <b id="coins"></b></span><span>🏆 <b id="best"></b></span></div>
+<div class="stats"><span><b id="time"></b>seconds</span><span><b id="coins"></b>coins</span><span><b id="best"></b>best</span></div>
 <div id="say" aria-live="polite"></div>
 <div class="two"><div>Customer wants<div class="cone" id="want"></div></div><div id="mine">Your cone<div class="cone" id="have"></div></div></div>
-<div id="btn"></div><button id="again">Restart 🔁</button></main>
+<div id="btn"></div><button id="again">Restart</button></main>
 <script>
-const F={Cherry:'#b3123f',Vanilla:'#fbe9b7',Chocolate:'#7a4632',Mango:'#ffb33f',Pistachio:'#a9c77b',Berry:'#8b5fbf'},T={Sprinkles:'🎊',Cookie:'🍪',Flake:'🍫'};
+const F={Cherry:'#b3123f',Vanilla:'#fbe9b7',Chocolate:'#7a4632',Mango:'#ffb33f',Pistachio:'#a9c77b',Berry:'#8b5fbf'},T={Sprinkles:1,Cookie:1,Flake:1};
 const $=i=>document.getElementById(i),pick=a=>a[Math.random()*a.length|0];
 let order,done,time,coins,served,timer,best=0;
 try{best=+localStorage.getItem('best')||0}catch(e){}
-for(const n in {...F,...T}){const b=document.createElement('button');b.dataset.n=n;b.innerHTML=F[n]?`<i style="background:${F[n]}"></i>${n}`:`<i>${T[n]}</i>${n}`;b.onclick=()=>tap(n);$('btn').append(b)}
-const cone=a=>a.slice().reverse().map(n=>F[n]?`<div class="s" style="background:${F[n]}"></div>`:`<div class="t">${T[n]}</div>`).join('')+'<div class="w"></div>';
+for(const n in {...F,...T}){const b=document.createElement('button');b.dataset.n=n;b.innerHTML=F[n]?`<i style="background:${F[n]}"></i>${n}`:n;b.onclick=()=>tap(n);$('btn').append(b)}
+const cone=a=>a.slice().reverse().map(n=>F[n]?`<div class="s" style="background:${F[n]}"></div>`:`<div class="t ${n}"></div>`).join('')+'<div class="w"></div>';
 function show(msg){const n=order[done];$('want').innerHTML=cone(order);$('have').innerHTML=cone(order.slice(0,done));$('time').textContent=time;$('coins').textContent=coins;$('best').textContent=best;
-$('say').textContent=time?(msg||'')+` Step ${done+1} of ${order.length}: tap ${n}`:`Time’s up! You served ${served} cones and earned ${coins} coins. Press Restart to play again.`;
+$('say').textContent=time?(msg||'')+` Step ${done+1} of ${order.length}: choose ${n}.`:`Time’s up! You served ${served} cones and earned ${coins} coins. Press Restart to play again.`;
 for(const b of $('btn').children)b.classList.toggle('next',time>0&&b.dataset.n==n)}
 function newOrder(){const n=served<2?1:served<5?2:3;order=[...Array.from({length:n},()=>pick(Object.keys(F))),pick(Object.keys(T))];done=0}
 function tap(n){if(!time)return;if(!timer)timer=setInterval(()=>{if(!--time){clearInterval(timer);if(coins>best){best=coins;try{localStorage.setItem('best',best)}catch(e){}}}show()},1000);
-if(n!=order[done]){const m=$('mine');m.classList.remove('no');m.offsetWidth;m.classList.add('no');return show('Oops!')}
-if(++done<order.length)return show();const e=order.length*5;coins+=e;served++;newOrder();show(`Yum! +${e} coins. Next customer!`)}
-function start(){clearInterval(timer);timer=0;time=60;coins=served=0;newOrder();show('Copy the cone on the left.')}
+if(n!=order[done]){const m=$('mine');m.classList.remove('no');m.offsetWidth;m.classList.add('no');return show('Not that one.')}
+if(++done<order.length)return show();const e=order.length*5;coins+=e;served++;newOrder();show(`Served, +${e}.`)}
+function start(){clearInterval(timer);timer=0;time=60;coins=served=0;newOrder();show('Match the order.')}
 $('again').onclick=start;start();
 </script></html>
