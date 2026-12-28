@@ -3,7 +3,8 @@
 <p align="center">Hi, I'm <b>Sohani</b>. By day I write code, by evening I crochet tiny yarn dreams,<br>and on weekends I'd rather be on a road trip to the beach.</p>
 
 <p align="center"><img src="assets/h_about.svg" width="100%" alt="About Me"></p>
-<p align="center">I’m a sophomore at <b>Symbiosis Institute of Technology</b>, Pune, and an <b>AI/ML Intern at Tata Hitachi</b>.<br>My interests are robotics, automation and artificial intelligence.</p>
+<p align="center">I’m an engineering student at <b>Symbiosis Institute of Technology, Pune</b>, working in robotics and automation, with a minor in <b>Artificial Intelligence</b>. I’m also an AI/ML intern at <b>Tata Hitachi</b>.</p>
+<p align="center">I like the point where code starts to move things: sensors, machines, and models that have to cope with the real world. My favourite question is what a robot should do when it meets something it has never seen before.</p>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
