@@ -16,23 +16,33 @@
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 <h2 align="center"><i>Choose your road trip</i></h2>
-<p align="center">pick a route, then pick a turn</p>
+<p align="center"><img src="assets/road.svg" width="100%" alt="A little car driving under the stars"></p>
+<p align="center">pick a road, pick a turn, collect your postcard</p>
 
-<details><summary>🌊 <b>Take the coast road</b></summary><blockquote>
-<details><summary>🌅 Follow the music</summary><blockquote>
-🎉 You reached a <b>sunset party</b> on the beach. Dance till the moon comes up.
+<details><summary>🌊 <b>Coast road</b>: windows down</summary><blockquote>
+<details><summary>🎶 Follow the music</summary><blockquote>
+<p><img src="assets/trip_party.svg" width="420" alt="Sunset party. You danced till the moon came up."></p>
 </blockquote></details>
-<details><summary>🐚 Follow the little signboard</summary><blockquote>
-🛍️ You found a <b>seaside market</b>. Your pockets are now full of shells.
+<details><summary>🪧 Follow the wobbly signboard</summary><blockquote>
+<p><img src="assets/trip_market.svg" width="420" alt="Seaside market. Your pockets are now full of shells."></p>
 </blockquote></details>
 
 </blockquote></details>
-<details><summary>⛰️ <b>Take the hill road</b></summary><blockquote>
-<details><summary>🧶 Stop at the tiny blue door</summary><blockquote>
-🧶 It is a <b>yarn shop</b>! There goes your weekend budget.
+<details><summary>⛰️ <b>Hill road</b>: pack a sweater</summary><blockquote>
+<details><summary>🚪 Knock on the tiny blue door</summary><blockquote>
+<p><img src="assets/trip_yarn.svg" width="420" alt="The yarn shop. There goes your weekend budget."></p>
 </blockquote></details>
-<details><summary>✨ Drive to the very top</summary><blockquote>
-🌙 You made it to a <b>stargazing spot</b>. Perfect place to crochet and dream.
+<details><summary>🔭 Drive to the very top</summary><blockquote>
+<p><img src="assets/trip_stars.svg" width="420" alt="Stargazing spot. Quick, a shooting star. Make a wish!"></p>
+</blockquote></details>
+
+</blockquote></details>
+<details><summary>❓ <b>Mystery road</b>: no map, no plan</summary><blockquote>
+<details><summary>🍒 Stop at the cherry stall</summary><blockquote>
+<p><img src="assets/trip_cherry.svg" width="420" alt="Cherry picnic. One for you, ten for the driver."></p>
+</blockquote></details>
+<details><summary>🐞 Take the glitchy shortcut</summary><blockquote>
+<p><img src="assets/trip_bug.svg" width="420" alt="Debug junction. You took a road trip and still found a bug."></p>
 </blockquote></details>
 
 </blockquote></details>
