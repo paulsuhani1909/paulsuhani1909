@@ -12,7 +12,7 @@
 <h2 align="center"><i>Where is the cherry hiding?</i></h2>
 <p align="center">open a shell and find it</p>
 
-<table align="center"><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell1.svg" width="160" alt="Shell 1"></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell2.svg" width="160" alt="Shell 2"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell3.svg" width="160" alt="Shell 3"></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell4.svg" width="160" alt="Shell 4"></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell5.svg" width="160" alt="Shell 5"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell6.svg" width="160" alt="Shell 6"></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell7.svg" width="160" alt="Shell 7"></summary>🍒 <b>You found it!</b> Sweet.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell8.svg" width="160" alt="Shell 8"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell9.svg" width="160" alt="Shell 9"></summary>Just sand here.</details></td></tr></table>
+<table align="center"><tr><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell1.svg" width="160" alt="Shell 1"></picture></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell2.svg" width="160" alt="Shell 2"></picture></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell3.svg" width="160" alt="Shell 3"></picture></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell4.svg" width="160" alt="Shell 4"></picture></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell5.svg" width="160" alt="Shell 5"></picture></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell6.svg" width="160" alt="Shell 6"></picture></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell7.svg" width="160" alt="Shell 7"></picture></summary>🍒 <b>You found it!</b> Sweet.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell8.svg" width="160" alt="Shell 8"></picture></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><picture><img src="assets/shell9.svg" width="160" alt="Shell 9"></picture></summary>Just sand here.</details></td></tr></table>
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 <h2 align="center"><i>Choose your road trip</i></h2>
@@ -20,6 +20,7 @@
 <p align="center">pick a road, pick a turn, collect your postcard</p>
 
 <details><summary>🌊 <b>Coast road</b>: windows down</summary><blockquote>
+<p><img src="assets/road_coast.svg" width="100%" alt="coast road"></p>
 <details><summary>🎶 Follow the music</summary><blockquote>
 <p><img src="assets/trip_party.svg" width="420" alt="Sunset party. You danced till the moon came up."></p>
 </blockquote></details>
@@ -29,6 +30,7 @@
 
 </blockquote></details>
 <details><summary>⛰️ <b>Hill road</b>: pack a sweater</summary><blockquote>
+<p><img src="assets/road_hill.svg" width="100%" alt="hill road"></p>
 <details><summary>🚪 Knock on the tiny blue door</summary><blockquote>
 <p><img src="assets/trip_yarn.svg" width="420" alt="The yarn shop. There goes your weekend budget."></p>
 </blockquote></details>
@@ -38,6 +40,7 @@
 
 </blockquote></details>
 <details><summary>❓ <b>Mystery road</b>: no map, no plan</summary><blockquote>
+<p><img src="assets/road_mystery.svg" width="100%" alt="mystery road"></p>
 <details><summary>🍒 Stop at the cherry stall</summary><blockquote>
 <p><img src="assets/trip_cherry.svg" width="420" alt="Cherry picnic. One for you, ten for the driver."></p>
 </blockquote></details>
