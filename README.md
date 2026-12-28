@@ -18,7 +18,7 @@
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 <p align="center"><img src="assets/h_scoop.svg" width="100%" alt="Cherry Scoop Shop"></p>
-<p align="center"><a href="https://paulsuhani1909.github.io/paulsuhani1909/?v=4"><img src="assets/shop.svg" width="100%" alt="Play the Cherry Scoop Shop game"></a></p>
+<p align="center"><a href="https://paulsuhani1909.github.io/paulsuhani1909/?v=5"><img src="assets/shop.svg" width="100%" alt="Play the Cherry Scoop Shop game"></a></p>
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
