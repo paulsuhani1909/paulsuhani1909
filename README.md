@@ -2,6 +2,9 @@
 
 <p align="center">Hi, I'm <b>Sohani</b>. By day I write code, by evening I crochet tiny yarn dreams,<br>and on weekends I'd rather be on a road trip to the beach.</p>
 
+<p align="center"><img src="assets/h_about.svg" width="100%" alt="About Me"></p>
+<p align="center">I’m a sophomore at <b>Symbiosis Institute of Technology</b>, Pune, and an <b>AI/ML Intern at Tata Hitachi</b>.<br>My interests are robotics, automation and artificial intelligence.</p>
+
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
 <p align="center"><img src="assets/h_love.svg" width="100%" alt="Little things I love"></p>
@@ -21,5 +24,5 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Python-8E1B3F?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Java-8E1B3F?style=flat-square" alt="Java"> <img src="https://img.shields.io/badge/C-8E1B3F?style=flat-square" alt="C"> <img src="https://img.shields.io/badge/SQL-8E1B3F?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/PyTorch-8E1B3F?style=flat-square" alt="PyTorch"> <img src="https://img.shields.io/badge/scikit--learn-8E1B3F?style=flat-square" alt="scikit-learn"> <img src="https://img.shields.io/badge/Flask-8E1B3F?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/Node.js-8E1B3F?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/Azure-8E1B3F?style=flat-square" alt="Azure"> <img src="https://img.shields.io/badge/Git-8E1B3F?style=flat-square" alt="Git"> </p>
 <p align="center"><img src="assets/h_hello.svg" width="100%" alt="Say Hello"></p>
-<p align="center"><a href="mailto:sohanipaul29@gmail.com">sohanipaul29@gmail.com</a><br><a href="https://github.com/paulsuhani1909">github.com/paulsuhani1909</a><br><a href="https://www.linkedin.com/in/sohanipaul2919">LinkedIn</a></p>
+<p align="center"><a href="mailto:sohanipaul29@gmail.com"><img src="assets/icon_email.svg" width="72" alt="Email"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/paulsuhani1909"><img src="assets/icon_github.svg" width="72" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sohanipaul2919"><img src="assets/icon_linkedin.svg" width="72" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;</p>
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Thank you for stopping by"></p>
