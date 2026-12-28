@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sohani’s Cherry Scoop Shop</title>
+<style>body{margin:0;background:#2a0712;color:#fff0f3;font:italic 18px Georgia,serif;text-align:center;padding:16px}button{font:inherit;border:0;border-radius:20px;padding:10px 16px;margin:4px;background:#f7d6c8;color:#3d0a18;cursor:pointer}
+#g{max-width:520px;margin:auto}.box{background:#4a0d1e;border:2px dashed #e5899f;border-radius:18px;padding:12px;margin:10px 0}.cone{display:flex;flex-direction:column-reverse;align-items:center;min-height:200px}
+.s{width:70px;height:56px;border-radius:50% 50% 40% 40%;margin-top:-12px;animation:d .25s}.w{width:0;height:0;border:32px solid transparent;border-top:70px solid #d99a5b;border-bottom:0;order:-1;margin-top:-8px}@keyframes d{from{transform:translateY(-60px)}}
+#bar{height:10px;background:#e5899f;border-radius:5px}</style>
+<div id="g"><h1>Cherry Scoop Shop</h1><div>Coins <b id="c">0</b> · Time <b id="t">60</b>s · Best <b id="h">0</b></div>
+<div class="box"><div id="o">Build each order from the bottom scoop up, then serve. Quick, correct orders earn bigger tips.</div><div id="bar"></div></div>
+<div class="box cone" id="k"></div><div id="f"></div><div id="p"></div><button onclick="serve()">Serve 🍨</button><button onclick="clearCone()">Bin it 🗑️</button><button onclick="start()">Open shop</button><p id="m"></p></div>
+<script>
+const F={Cherry:'#b3123f',Vanilla:'#fbe9b7',Chocolate:'#7a4632',Mango:'#ffb33f',Pistachio:'#a9c77b'},T={Sprinkles:'🎊',Cherry:'🍒',Cookie:'🍪',Flake:'🍫'},W=['A sleepy coder','Your crochet aunty','A sunburnt surfer','A road-tripper','A hungry intern'];
+let order,cone=[],top_='',coins=0,time=0,streak=0,pat=0,timer,best=0;
+try{best=+localStorage.getItem('best')||0}catch(e){}
+const $=i=>document.getElementById(i),pick=a=>a[Math.random()*a.length|0];$('h').textContent=best;
+for(const n in F){const b=document.createElement('button');b.textContent=n;b.style.borderBottom='6px solid '+F[n];b.onclick=()=>{if(time&&cone.length<4){cone.push(n);draw()}};$('f').append(b)}
+for(const n in T){const b=document.createElement('button');b.textContent=T[n]+' '+n;b.onclick=()=>{if(time){top_=n;draw()}};$('p').append(b)}
+function draw(){$('k').innerHTML='<div class="w"></div>'+cone.map(n=>`<div class="s" style="background:${F[n]}"></div>`).join('')+(top_?`<div style="font-size:34px;margin-top:-10px">${T[top_]}</div>`:'')}
+function next(){const n=Math.min(4,1+Math.random()*(2+coins/60)|0);order={s:Array.from({length:n},()=>pick(Object.keys(F))),t:pick(Object.keys(T))};pat=100;$('o').textContent=`${pick(W)} wants: ${order.s.join(', then ')}, topped with ${order.t} ${T[order.t]}`;clearCone()}
+function clearCone(){cone=[];top_='';draw()}
+function serve(){if(!time)return;if(cone.join()==order.s.join()&&top_==order.t){streak++;const e=order.s.length*5+(pat/10|0)+streak;coins+=e;$('m').textContent=`Yum! +${e} coins, ${streak} in a row`;next()}else{streak=0;time=Math.max(1,time-3);$('m').textContent='That is not quite the order. 3 seconds lost.'}$('c').textContent=coins}
+function start(){clearInterval(timer);coins=streak=0;time=60;$('c').textContent=0;$('m').textContent='';next();timer=setInterval(()=>{pat-=1.2;$('bar').style.width=Math.max(0,pat)+'%';if(pat<=0){streak=0;next();$('m').textContent='Your customer melted away!'}tick=(tick+1)%10;if(!tick){$('t').textContent=--time;if(time<=0){clearInterval(timer);time=0;if(coins>best){best=coins;try{localStorage.setItem('best',best)}catch(e){}}$('h').textContent=best;$('o').textContent=`Shop closed! You earned ${coins} coins. Can you beat it?`}}},100)}
+let tick=0;draw();
+</script></html>
