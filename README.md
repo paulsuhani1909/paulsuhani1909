@@ -1,96 +1,45 @@
-<div align="center">
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Sohani Paul: code, crochet and a little sea breeze"></p>
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/hero.svg" width="100%" alt="Sohani Paul pastel banner"/>
+<p align="center">Hi, I'm <b>Sohani</b>. By day I write code, by evening I crochet tiny yarn dreams,<br>and on weekends I'd rather be on a road trip to the beach.</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=E86A9F&center=true&vCenter=true&width=700&lines=%F0%9F%8E%80+Hey+there%2C+I'm+Sohani;%F0%9F%98%8C+Cute%2C+clever+%26+a+little+smug;%F0%9F%92%BF+Code%2C+crochet+%26+good+vibes;%F0%9F%A7%B6+Crochet+queen+with+a+keyboard;%F0%9F%8F%96%EF%B8%8F+Beach+babe+with+a+laptop;%F0%9F%9A%97+Cars%2C+parties+%26+pretty+things" alt="Typing SVG" />
+<p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
-<br/>
+<h2 align="center"><i>Little things I love</i></h2>
+<p align="center"><img src="assets/card0.svg" width="24%" alt="Code: and fixing the bugs I wrote"> <img src="assets/card1.svg" width="24%" alt="Crochet: tiny yarn dreams"> <img src="assets/card2.svg" width="24%" alt="Cars: and long road trips"> <img src="assets/card3.svg" width="24%" alt="Beaches: sunsets and parties"> </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=paulsuhani1909&label=Cuties%20visited&color=f4a6c0&style=for-the-badge)
-[![Email](https://img.shields.io/badge/Email_Me-e87fa8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohanipaul29@gmail.com)
-<!-- LinkedIn: replace YOUR-LINKEDIN and uncomment
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-b794f4?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
--->
+<p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/equalizer.svg" width="100%" alt="soft equalizer"/>
+<h2 align="center"><i>Where is the cherry hiding?</i></h2>
+<p align="center">open a shell and find it</p>
 
-</div>
+<table align="center"><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell1.svg" width="160" alt="Shell 1"></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell2.svg" width="160" alt="Shell 2"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell3.svg" width="160" alt="Shell 3"></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell4.svg" width="160" alt="Shell 4"></summary>A little sea breeze.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell5.svg" width="160" alt="Shell 5"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell6.svg" width="160" alt="Shell 6"></summary>Just sand here.</details></td></tr><tr><td align="center" valign="top" width="200"><details><summary><img src="assets/shell7.svg" width="160" alt="Shell 7"></summary>🍒 <b>You found it!</b> Sweet.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell8.svg" width="160" alt="Shell 8"></summary>Only a pebble.</details></td><td align="center" valign="top" width="200"><details><summary><img src="assets/shell9.svg" width="160" alt="Shell 9"></summary>Just sand here.</details></td></tr></table>
+<p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
+<h2 align="center"><i>Choose your road trip</i></h2>
+<p align="center">pick a route, then pick a turn</p>
 
-## 🎀 About Me
+<details><summary>🌊 <b>Take the coast road</b></summary><blockquote>
+<details><summary>🌅 Follow the music</summary><blockquote>
+🎉 You reached a <b>sunset party</b> on the beach. Dance till the moon comes up.
+</blockquote></details>
+<details><summary>🐚 Follow the little signboard</summary><blockquote>
+🛍️ You found a <b>seaside market</b>. Your pockets are now full of shells.
+</blockquote></details>
 
-```text
-🎀  Name          : Sohani Paul
-💻  Obsessed with : Code (and fixing the bugs I wrote)
-🧶  Also into     : Crochet, tiny yarn dreams
-🚗  Also into     : Cars & road trips
-🏖️  Also into     : Beaches, sunsets & sea breeze
-🎉  Also into     : Parties, music, glitter & dancing
-🌙  Currently     : Building BeetleBot Lite 🪲 + Statement Analyzer 📄
-💬  Ask me about  : Python, ML, crochet patterns, road trips & beach spots
-```
+</blockquote></details>
+<details><summary>⛰️ <b>Take the hill road</b></summary><blockquote>
+<details><summary>🧶 Stop at the tiny blue door</summary><blockquote>
+🧶 It is a <b>yarn shop</b>! There goes your weekend budget.
+</blockquote></details>
+<details><summary>✨ Drive to the very top</summary><blockquote>
+🌙 You made it to a <b>stargazing spot</b>. Perfect place to crochet and dream.
+</blockquote></details>
 
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
+</blockquote></details>
 
-## 🌸 Tech Stack
+<p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
 
-<div align="center">
-
-<sub><b>✿ Programming ✿</b></sub>
-
-![Python](https://img.shields.io/badge/Python-f4a6c0?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-b794f4?style=for-the-badge&logo=flask&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-7fb5e8?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-f08fb4?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-c9a7f0?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-f4a6c0?style=for-the-badge&logo=pytorch&logoColor=white)
-![C](https://img.shields.io/badge/C-b794f4?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-7fb5e8?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-f08fb4?style=for-the-badge&logo=mysql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-c9a7f0?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-<sub><b>✿ Machine Learning & Vision ✿</b></sub>
-
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-f4a6c0?style=for-the-badge&logo=opencv&logoColor=white)
-![Grad-CAM](https://img.shields.io/badge/Grad--CAM-b794f4?style=for-the-badge)
-![SAM / U-Net](https://img.shields.io/badge/SAM_%2F_U--Net-7fb5e8?style=for-the-badge)
-
-<sub><b>✿ Cloud & Tools ✿</b></sub>
-
-![Azure](https://img.shields.io/badge/Azure-7fb5e8?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-f08fb4?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-c9a7f0?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f4a6c0?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-b794f4?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
-
-## 🚗 Road Trip to the Beach
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/road-trip.svg" width="100%" alt="pink car driving to the beach"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/divider.svg" width="100%" alt="divider"/>
-
-## 💌 Let's Collab
-
-Got a project idea, a crochet pattern, a road trip plan or a beach party? Let's talk! 🎀
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Slide_Into_My_Inbox-e87fa8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohanipaul29@gmail.com)
-
-<img src="https://raw.githubusercontent.com/paulsuhani1909/paulsuhani1909/main/assets/equalizer.svg" width="100%" alt="soft equalizer"/>
-
-**🌙 Code. Crochet. Cars. Beaches. Parties. Repeat. 🎀**
-
-*⭐ Star a repo if it made you smile!*
-
-</div>
-
+<p align="center"><img src="https://img.shields.io/badge/Python-8E1B3F?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Java-8E1B3F?style=flat-square" alt="Java"> <img src="https://img.shields.io/badge/C-8E1B3F?style=flat-square" alt="C"> <img src="https://img.shields.io/badge/SQL-8E1B3F?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/PyTorch-8E1B3F?style=flat-square" alt="PyTorch"> <img src="https://img.shields.io/badge/scikit--learn-8E1B3F?style=flat-square" alt="scikit-learn"> <img src="https://img.shields.io/badge/Flask-8E1B3F?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/Node.js-8E1B3F?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/Azure-8E1B3F?style=flat-square" alt="Azure"> <img src="https://img.shields.io/badge/Git-8E1B3F?style=flat-square" alt="Git"> </p>
+<h3 align="center"><i>Say Hello</i></h3>
+<p align="center"><a href="mailto:sohanipaul29@gmail.com">sohanipaul29@gmail.com</a><br><a href="https://github.com/paulsuhani1909">github.com/paulsuhani1909</a></p>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thank you for stopping by"></p>
