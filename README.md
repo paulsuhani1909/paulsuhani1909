@@ -26,3 +26,4 @@
 <p align="center"><img src="assets/h_hello.svg" width="100%" alt="Say Hello"></p>
 <p align="center"><a href="mailto:sohanipaul29@gmail.com"><img src="assets/icon_email.svg" width="72" alt="Email"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/paulsuhani1909"><img src="assets/icon_github.svg" width="72" alt="GitHub"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sohanipaul2919"><img src="assets/icon_linkedin.svg" width="72" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;</p>
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Sea at night"></p>
+<p align="center">Thanks for stopping by, and may your code run on the first try! 🌊</p>
